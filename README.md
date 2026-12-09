@@ -45,7 +45,8 @@ Sillhouette's pacing, wording and measurement approach draw on published work. T
 | **Stephen Hughes, Haipeng Liu, Dingchang Zheng** | [Influences of Sensor Placement Site and Subject Posture on Measurement of Respiratory Frequency Using Triaxial Accelerometers](https://doi.org/10.3389/fphys.2020.00823). *Frontiers in Physiology* 11, 823 (2020). 34 healthy adults. | Accelerometer error was under 0.03 Hz (about 2 breaths/min) at any site or posture, and smaller when lying down. This is why the app asks you to lie on your back with the phone on your chest or belly. |
 | **Landreani and colleagues** (Politecnico di Milano) | [Smartphone triaxial accelerometer for respiratory frequency during controlled breathing](https://re.public.polimi.it/bitstream/11311/1045105/1/137-402_Landreani.pdf) (conference paper). | Used the Lomb-Scargle periodogram for unevenly sampled accelerometer data, which informs the spectral estimator in `src/dsp.js`. |
 
-More detail, and what each result does *not* show, is in [`docs/EVIDENCE.md`](docs/EVIDENCE.md).
+<img width="1918" height="1077" alt="image" src="https://github.com/user-attachments/assets/a5bd1f4a-ec83-463d-952d-43cceb37df8c" />
+
 
 ### Art and software
 
