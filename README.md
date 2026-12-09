@@ -31,8 +31,6 @@ All signal processing is in [`src/dsp.js`](src/dsp.js) as pure functions (no Rea
 5. The rate is estimated two ways, by spectral peak and by cycle counting, and **only shown when the two agree**.
 6. Motion, weak signal and data gaps are detected, and the app says "signal not clear yet" instead of guessing.
 
-Design notes and limitations are in [`docs/EVIDENCE.md`](docs/EVIDENCE.md) (Thai).
-
 
 ## Research behind the design
 
