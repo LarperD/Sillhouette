@@ -1,17 +1,7 @@
 
 <div align="center">
 <img width="590" height="126" alt="banner" src="https://github.com/user-attachments/assets/0031c4d4-2d80-4fa1-b235-ed41460052f8" />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/art/banner.dark.svg">
-  <img alt="Sillhouette: Smart Breathing" src="banner.svg">
-</picture>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/art/campfire.dark.svg">
-  <img alt="a campfire, in ascii" src="docs/art/campfire.svg" width="32%">
-</picture>
 
 <br>
 
