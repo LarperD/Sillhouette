@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/art/banner.dark.svg">
-  <img alt="Sillhouette: Smart Breathing" src="docs/art/banner.svg">
+  <img alt="Sillhouette: Smart Breathing" src="banner.svg">
 </picture>
 
 <br>
