@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/art/banner.dark.svg">
-  <img alt="Sillhouette: breathe slower. rest." src="docs/art/banner.svg">
+  <img alt="Sillhouette: Smart Breathing" src="docs/art/banner.svg">
 </picture>
 
 <br>
@@ -10,14 +10,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/art/campfire.dark.svg">
   <img alt="a campfire, in ascii" src="docs/art/campfire.svg" width="32%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/art/aurora.dark.svg">
-  <img alt="an aurora, in ascii" src="docs/art/aurora.svg" width="32%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/art/whale.dark.svg">
-  <img alt="a whale, in ascii" src="docs/art/whale.svg" width="32%">
 </picture>
 
 <br>
