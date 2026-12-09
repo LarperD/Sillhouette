@@ -22,9 +22,9 @@
 
 <br>
 
-A calm, offline breathing guide. Rest your phone on your chest, and Sillhouette measures your breathing from the motion sensor, then leads you toward a slower rhythm with sound and a spoken guide.
+CALM THE ##CK DOWN BRO !?
 
-<sub>Thai interface · React + Vite · Android via Capacitor · art by <a href="https://ascii.rest">ascii.rest</a></sub>
+<sub>React + Vite · Capacitor [ art by <a href="https://ascii.rest">ascii.rest</a></sub> ]
 
 </div>
 
